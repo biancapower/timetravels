@@ -17,7 +17,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-intl": "12.2.3",
-    "temporal-polyfill": "1.0.8",
+    "temporal-polyfill": "1.0.9",
     "workbox-window": "7.4.1"
   },
   "devDependencies": {
